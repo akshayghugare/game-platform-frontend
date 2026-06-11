@@ -1,1 +1,1 @@
-# game-platform-frontend
+# my-game-platform-frontend
